@@ -1,0 +1,27 @@
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <bean id="doctor1" class="jspiders.Hospital_injection.dto.Doctor">
+        <property name="id" value="2500"/>
+        <property name="name" value="Dr. Smith"/>
+        <property name="email" value="dr.smith@example.com"/>
+        <property name="contact" value="9876543210"/>
+        <property name="qualifications">
+            <list>
+                <value>MBBS</value>
+                <value>MD</value>
+            </list>
+        </property>
+    </bean>
+
+    <bean id="hospital1" class="jspiders.Hospital_injection.dto.Hospital">
+        <property name="id" value="1"/>
+        <property name="name" value="Apollo"/>
+        <property name="address" value="Chennai"/>
+        <property name="doctor" ref="doctor1"/>
+    </bean>
+
+</beans>
