@@ -1,6 +1,7 @@
 package jspiders.Hospital_injection.dto;
 
 import lombok.Data;
+import java.util.List;
 
 @Data
 public class Hospital {
@@ -8,5 +9,5 @@ public class Hospital {
     private String name;
     private String address;
 
-    private Doctor doctor;  // 👈 must exist with proper getter/setter
+    private List<Doctor> doctors;  // many doctors
 }

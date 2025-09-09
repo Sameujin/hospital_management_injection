@@ -5,9 +5,9 @@
            http://www.springframework.org/schema/beans/spring-beans.xsd">
 
     <bean id="doctor1" class="jspiders.Hospital_injection.dto.Doctor">
-        <property name="id" value="2500"/>
+        <property name="id" value="1"/>
         <property name="name" value="Dr. Smith"/>
-        <property name="email" value="dr.smith@example.com"/>
+        <property name="email" value="dr.smith@gmail.com"/>
         <property name="contact" value="9876543210"/>
         <property name="qualifications">
             <list>
@@ -17,11 +17,73 @@
         </property>
     </bean>
 
+    <bean id="doctor2" class="jspiders.Hospital_injection.dto.Doctor">
+        <property name="id" value="2"/>
+        <property name="name" value="Dr. Hari"/>
+        <property name="email" value="dr.hari@gmail.com"/>
+        <property name="contact" value="98875846987"/>
+        <property name="qualifications">
+            <list>
+                <value>MBBS</value>
+                <value>MD</value>
+                <value>MS</value>
+            </list>
+        </property>
+    </bean>
+
+    <bean id="doctor3" class="jspiders.Hospital_injection.dto.Doctor">
+        <property name="id" value="3"/>
+        <property name="name" value="Dr. Jeeva"/>
+        <property name="email" value="dr.jeeva@gmail.com"/>
+        <property name="contact" value="98987548657"/>
+        <property name="qualifications">
+            <list>
+                <value>MBBS</value>
+            </list>
+        </property>
+    </bean>
+
+    <bean id="doctor4" class="jspiders.Hospital_injection.dto.Doctor">
+        <property name="id" value="4"/>
+        <property name="name" value="Dr. Ari"/>
+        <property name="email" value="dr.Ari@gmail.com"/>
+        <property name="contact" value="98875846987"/>
+        <property name="qualifications">
+            <list>
+                <value>MBBS</value>
+                <value>MD</value>
+                <value>MS</value>
+            </list>
+        </property>
+    </bean>
+
+    <bean id="doctor5" class="jspiders.Hospital_injection.dto.Doctor">
+        <property name="id" value="5"/>
+        <property name="name" value="Dr. Sam"/>
+        <property name="email" value="dr.Sam@gmail.com"/>
+        <property name="contact" value=""/>
+        <property name="qualifications">
+            <list>
+                <value>MBBS</value>
+                <value>MD</value>
+                <value>MS</value>
+            </list>
+        </property>
+    </bean>
+
     <bean id="hospital1" class="jspiders.Hospital_injection.dto.Hospital">
         <property name="id" value="1"/>
         <property name="name" value="Apollo"/>
         <property name="address" value="Chennai"/>
-        <property name="doctor" ref="doctor1"/>
+        <property name="doctors">
+            <list>
+                <ref bean="doctor1"/>
+                <ref bean="doctor2"/>
+                <ref bean="doctor3"/>
+                <ref bean="doctor4"/>
+                <ref bean="doctor5"/>
+            </list>
+        </property>
     </bean>
 
 </beans>
